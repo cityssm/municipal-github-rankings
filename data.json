@@ -8,9 +8,9 @@
       "longitude": -84.3421,
       "repositories": 202,
       "stars": 321,
-      "forks": 58,
-      "issues": 714,
-      "lastUpdate": "2026-11-30T08:26:35Z",
+      "forks": 59,
+      "issues": 725,
+      "lastUpdate": "2026-12-01T02:24:48Z",
       "languages": {
         "Java": 4,
         "TypeScript": 92,
@@ -90,8 +90,8 @@
       "repositories": 56,
       "stars": 87,
       "forks": 33,
-      "issues": 387,
-      "lastUpdate": "2026-11-27T20:37:19Z",
+      "issues": 385,
+      "lastUpdate": "2026-11-30T21:40:24Z",
       "languages": {
         "Jupyter Notebook": 9,
         "PLpgSQL": 2,
@@ -339,5 +339,5 @@
       "languages": {}
     }
   ],
-  "refreshMillis": 1796030024726
+  "refreshMillis": 1796095295301
 }
