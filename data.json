@@ -9,11 +9,11 @@
       "repositories": 202,
       "stars": 323,
       "forks": 59,
-      "issues": 747,
-      "lastUpdate": "2026-12-07T08:25:22Z",
+      "issues": 753,
+      "lastUpdate": "2026-12-08T01:00:35Z",
       "languages": {
-        "JavaScript": 36,
         "TypeScript": 92,
+        "JavaScript": 36,
         "Java": 4,
         "Markdown": 1,
         "HTML": 18,
@@ -32,13 +32,13 @@
       "latitude": 45.5017,
       "longitude": -73.5673,
       "repositories": 89,
-      "stars": 201,
+      "stars": 202,
       "forks": 141,
       "issues": 353,
-      "lastUpdate": "2026-12-06T21:40:30Z",
+      "lastUpdate": "2026-12-07T23:38:56Z",
       "languages": {
-        "C": 1,
         "TypeScript": 19,
+        "C": 1,
         "Python": 9,
         "HTML": 2,
         "SCSS": 1,
@@ -90,8 +90,8 @@
       "repositories": 56,
       "stars": 88,
       "forks": 33,
-      "issues": 385,
-      "lastUpdate": "2026-12-04T20:42:58Z",
+      "issues": 388,
+      "lastUpdate": "2026-12-07T21:54:39Z",
       "languages": {
         "Jupyter Notebook": 9,
         "PLpgSQL": 2,
@@ -339,5 +339,5 @@
       "languages": {}
     }
   ],
-  "refreshMillis": 1796634767031
+  "refreshMillis": 1796697696216
 }
