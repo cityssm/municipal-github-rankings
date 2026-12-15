@@ -7,13 +7,13 @@
       "latitude": 46.5197,
       "longitude": -84.3421,
       "repositories": 203,
-      "stars": 323,
+      "stars": 322,
       "forks": 59,
-      "issues": 789,
-      "lastUpdate": "2026-12-13T13:00:47Z",
+      "issues": 797,
+      "lastUpdate": "2026-12-15T08:43:19Z",
       "languages": {
-        "TypeScript": 93,
         "JavaScript": 36,
+        "TypeScript": 93,
         "Java": 4,
         "Markdown": 1,
         "HTML": 18,
@@ -90,8 +90,8 @@
       "repositories": 56,
       "stars": 88,
       "forks": 33,
-      "issues": 387,
-      "lastUpdate": "2026-12-11T19:56:49Z",
+      "issues": 389,
+      "lastUpdate": "2026-12-14T21:37:23Z",
       "languages": {
         "Jupyter Notebook": 9,
         "PLpgSQL": 2,
@@ -339,5 +339,5 @@
       "languages": {}
     }
   ],
-  "refreshMillis": 1797220879676
+  "refreshMillis": 1797330262134
 }
