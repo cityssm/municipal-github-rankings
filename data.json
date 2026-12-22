@@ -9,11 +9,11 @@
       "repositories": 203,
       "stars": 323,
       "forks": 60,
-      "issues": 805,
-      "lastUpdate": "2026-12-22T06:25:06Z",
+      "issues": 796,
+      "lastUpdate": "2026-12-22T18:41:16Z",
       "languages": {
-        "JavaScript": 36,
         "TypeScript": 93,
+        "JavaScript": 36,
         "Java": 4,
         "Markdown": 1,
         "HTML": 18,
@@ -90,8 +90,8 @@
       "repositories": 56,
       "stars": 88,
       "forks": 33,
-      "issues": 384,
-      "lastUpdate": "2026-12-22T05:08:15Z",
+      "issues": 387,
+      "lastUpdate": "2026-12-22T16:59:00Z",
       "languages": {
         "Jupyter Notebook": 9,
         "PLpgSQL": 2,
@@ -339,5 +339,5 @@
       "languages": {}
     }
   ],
-  "refreshMillis": 1797923379308
+  "refreshMillis": 1797968702682
 }
