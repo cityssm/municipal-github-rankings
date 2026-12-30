@@ -9,8 +9,8 @@
       "repositories": 203,
       "stars": 323,
       "forks": 61,
-      "issues": 794,
-      "lastUpdate": "2026-12-29T07:48:15Z",
+      "issues": 787,
+      "lastUpdate": "2026-12-30T05:56:21Z",
       "languages": {
         "TypeScript": 93,
         "JavaScript": 36,
@@ -35,7 +35,7 @@
       "stars": 202,
       "forks": 142,
       "issues": 353,
-      "lastUpdate": "2026-12-25T14:31:24Z",
+      "lastUpdate": "2026-12-30T06:08:24Z",
       "languages": {
         "TypeScript": 19,
         "C": 1,
@@ -339,5 +339,5 @@
       "languages": {}
     }
   ],
-  "refreshMillis": 1798576351360
+  "refreshMillis": 1798615740362
 }
